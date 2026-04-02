@@ -1,0 +1,1 @@
+[Student]-(Login),[Teacher]-(Login),(Login)<(Display Locked),(Login)>(Verify Credentials),[Teacher]-(Add Student),(Add Student)<(Display Added),[Teacher]-(Add Grades),(Add Grades)<(View Stats),[Student]-(View Grades), [Student]-(View Uni Details),  [Teacher]-(View Students), [Admin]-(Add Subjects), [Admin]-(Create Account), (Create Account)<(Display Account Already Created)
