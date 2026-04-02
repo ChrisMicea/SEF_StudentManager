@@ -3,6 +3,6 @@ module com.studentmanager.sef_lab5 {
     requires javafx.fxml;
 
 
-    opens com.studentmanager.sef_lab5 to javafx.fxml;
-    exports com.studentmanager.sef_lab5;
+    opens loose.oose.fis.lab.student.manager to javafx.fxml;
+    exports loose.oose.fis.lab.student.manager;
 }
