@@ -1,7 +1,9 @@
-# **Student Manager Application**
+# **Student Manager Application (Lab 5)**
 
 ## _Introduction_
 This application is an exercise for the FIS laboratory. You can find the lab assignment on the [lab web page](http://labs.cs.upt.ro/~oose/pmwiki.php/FSE/LAB2019).
+
+**Note:** This lab is primarily a learning exercise for _Git_ workflow and provides a brief introduction to JavaFX. For the fully implemented Student Manager application with JavaFX interface, see [Lab 4](../Lab4/studentManager-main).
 
 The application is meant to help you learn _Git_. At the same time, we aim at giving you a very short introduction to JavaFX.
 
